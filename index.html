@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Team Profiles</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #111827;
+      --accent: #6366f1;
+      --accent2: #22c55e;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Poppins", sans-serif; }
+
+    body { background: linear-gradient(180deg, #020617, #0f172a); color: var(--text); }
+
+    header { text-align: center; padding: 50px 20px 20px; }
+
+    header h1 { font-size: 36px; background: linear-gradient(90deg, #6366f1, #22c55e); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+
+    header p { color: var(--muted); margin-top: 10px; }
+
+    .profiles { max-width: 1100px; margin: 40px auto 60px; padding: 0 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 25px; }
+
+    .card { background: var(--card); border-radius: 18px; padding: 25px 20px; text-align: center; border: 1px solid rgba(255,255,255,0.05); transition: 0.3s; }
+
+    .card:hover { transform: translateY(-6px); border-color: rgba(99,102,241,0.5); box-shadow: 0 15px 35px rgba(0,0,0,0.5); }
+
+    .card img { width: 100px; height: 100px; border-radius: 50%; object-fit: cover; margin-bottom: 15px; border: 3px solid rgba(99,102,241,0.6); }
+
+    .card h3 { margin-bottom: 5px; font-size: 18px; }
+
+    .role { font-size: 13px; color: var(--accent2); margin-bottom: 10px; }
+
+    .card p { font-size: 13px; color: var(--muted); margin-bottom: 10px; }
+
+    .socials { margin-top: 10px; }
+    .socials a { margin: 0 5px; color: var(--accent); font-size: 14px; text-decoration: none; transition: 0.3s; }
+    .socials a:hover { color: var(--accent2); }
+
+    .projects { font-size: 12px; color: var(--muted); text-align: left; margin-top: 10px; }
+
+    footer { text-align: center; padding: 25px; border-top: 1px solid rgba(255,255,255,0.05); color: var(--muted); }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Our Team</h1>
+  <p>Meet the amazing people behind the project</p>
+</header>
+
+<section class="profiles">
+
+  <div class="card">
+    <img src="blessing.jpg" alt="Profile">
+    <h3>Blessing Awane</h3>
+    <div class="role">Frontend Developer</div>
+    <p> I'm a Computer Science student with a passion for coding, problem-solving, and innovation. I'm fascinated by the intersection of tech and creativity, and I'm always looking to learn more about AI, data science, and software engineering. When I'm not coding, you can find me exploring new tech trends, contributing to open-source projects, or experimenting with new languages. </p>
+    <div class="projects" style="text-align: center;">Projects: Personal Portfolio And Also A Teachers Attendance System</div>
+    <div class="socials">
+      <a href="https://github.com/blessingawane1-source">GitHub</a>
+      <a href="https://www.linkedin.com/in/blesssing-awane-78904a3b3?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app">LinkedIn</a>
+      
+    </div>
+  </div>
+  
+  <div class="card">
+    <img src="2.jpeg" alt="Profile">
+    <h3>Wayo Safia</h3>
+    <div class="role">Team Page Developer</div>
+    <p>Front-end developer with a passion for building an inclusive digital world through creative experimentation with HTML, CSS, and JavaScript. I'm dedicated to mastering the right tools for the job to ensure the web remains accessible and intuitive for everyone, while always keeping an eye out for the next tool that can help me build more inclusive web environments</p>
+    <div class="projects" style="text-align: center;">Projects: Personal Portfolio And Personal Website</div>
+    <div class="socials">
+      <a href="#">GitHub</a>
+      <a href="https://www.linkedin.com/in/wayo-safia-5b630035a?utm_source=share_via&utm_content=profile&utm_medium=member_android">LinkedIn</a>
+      
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="3.jpeg" alt="Profile">
+    <h3>Iddrisu Hidaya Wunnam</h3>
+    <div class="Role">Homepage Developer 
+    </div>
+    <p>My name is Hidaya Wunnam Iddrisu. I am a passionate and dedicated Frontend Developer with a strong interest in building interactive and responsive websites. I enjoy transforming creative ideas into functional and visually appealing digital experiences using clean and structured code. Through continuous practice and hands-on projects, I am constantly improving my skills and expanding my knowledge in web development. I am driven by growth, collaboration, and the desire to build impactful solutions.</p>
+    <div class="projects" style="text-align: center;">Projects: Personal Portfolio,calculator Application</div>
+    <div class="socials">
+           <a href="#">GitHub</a>
+      <a href="https://www.linkedin.com/in/hidaya-iddrisu-1ab14b343?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">LinkedIn</a>      
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="4.jpeg" alt="Profile">
+    <h3>Majeed Suweiba</h3>
+    <div class="role">QA & Content Manager</div>
+    <p>de At A Time </p>
+    <div class="projects" style="text-align: center;">Projects: Personal Portfolio</div>I'm Suweiba Majeed, a Computer Science student at the University for Development Studies. 
+I’m a beginner  diving into the world of coding. , currently learning Python, Java, C++, HTML/CSS, and JavaScript.  
+Even though I face financial challenges, I stay resilient and focused on building a strong foundation in tech.  
+I’m passionate about using technology to solve problems and support digital literacy in my community.  
+My dream is to become a software developer and cybersecurity professional, while inspiring young women to pursue careers in technology.
+    <div class="socials">
+          <a href="#">GitHub</a>
+      <a href="https://www.linkedin.com/in/suweiba-majeed-9a9891399?trk=contact-info">LinkedIn</a>
+      
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="5.jpeg" alt="Profile">
+    <h3>Boakye Mohammed Nazifa Anima</h3>
+    <div class="role">Project Lead</div>
+    <p>Computer Science student and aspiring software engineer passionate about building structured and impactful digital solutions. Skilled in HTML, CSS, and foundational JavaScript, with experience using Git and GitHub for collaborative development and version control. Beyond coding, I lead and organize tech-driven initiatives that empower women to grow, build, and thrive in technology.
+
+I am a purpose-driven and resilient young leader who believes in growth through challenges. My journey has shaped me into someone who leads with empathy, confidence, and determination. I am passionate about self-development, leadership, and inspiring others to embrace change, overcome obstacles, and become the best version of themselves.</p>
+    <div class="projects" style="text-align: center;">Projects: Developed an Application For An Academic\Quiz Or Task Management System</div>
+    <div class="socials">
+            <a href="">GitHub</a>
+      <a href="https://www.linkedin.com/in/boakye-mohammed-nazifa-anima">LinkedIn</a>
+      
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="6.jpeg" alt="Profile">
+    <h3>Zenabu Mumuni</h3>
+    <div class="role">QA & Content Manager</div>
+    <p>My name is Mumuni Zenabu, and I’m a Computer Science student at the University for Development Studies.  
+I’m a beginner in coding, currently learning Python, Java, C++, HTML/CSS, and JavaScript.  
+Even though I face financial challenges, I stay resilient and focused on building a strong foundation in tech.  
+I’m passionate about using technology to solve problems and support digital literacy in my community.  
+My dream is to become a software developer and cybersecurity professional, while inspiring young women to pursue careers in technology..</p>
+    <div class="projects" style="text-align: center;">Projects: Personal Portfolio And Personal Website</div>
+    <div class="socials">
+          <a href="#">GitHub</a>
+      <a href="https://www.linkedin.com/in/wayo-safia-5b630035a?utm_source=share_via&utm_content=profile&utm_medium=member_android">LinkedIn</a>
+      
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="7.jpeg" alt="Profile">
+    <h3>Mariam Chantiwuni Mohammed</h3>
+    <div class="role">UI\Design</div>
+    <p>Passionate about creating Aspiring Machine Learning and AI Engineer passionate about building intelligent systems that solve real world problems. Currently strengthening my skills in programming, algorithms, and data structures while working on practical projects and continuous learning..</p>
+    <div class="projects" style="text-align: center;">Projects: Personal Portfolio And A Shoe Website.</div>
+    <div class="socials">
+            <a href="#">GitHub</a>
+      <a href="https://www.linkedin.com/in/mariam-chantiwuni-mohammed-157a1629a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app">LinkedIn</a>
+      
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="8.jpeg" alt="Profile">
+    <h3>Abigail Wewura Ajongbah</h3>
+    <div class="role">Project Page Developer</div>
+    <p>I am a passionate frontend developer who loves building clean, user-friendly interfaces.
+I enjoy working with creative teams and turning ideas into beautiful websites.
+I am a computer science student who is passionate about learning and exploring the ever-evolving tech world. I am resilient, self-motivated, and always eager to grow, even in the face of challenges. I continuously encourage myself to pursue my goals and achieve excellence through dedication and hard work.</p>
+    <div class="projects" style="text-align: center;">Projects: Personal Portfolio</div>
+    <div class="socials">
+                <a href="#">GitHub</a>
+      <a href="https://www.linkedin.com/in/abigail-wewura-ajongbah">LinkedIn</a>
+      
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Team Portfolio</p>
+</footer>
+
+</body>
+</html>
